@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "dev.nrctweaks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SkyRendererMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
